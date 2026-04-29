@@ -383,4 +383,4 @@ def get_stock():
         return jsonify({"error": "查無資料，請確認股票代號"}), 404
 
 if __name__ == "__main__":
-    app.run()
+    app.run(host="0.0.0.0", port=10000)
